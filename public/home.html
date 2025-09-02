@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ResearchConnect</title>
+  <link rel="stylesheet" href="home.css" />
+  <script defer src="/js/main.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container navbar-container">
+      <a href="/" class="logo">ResearchConnect</a>
+      <ul class="nav-links">
+        <li><a href="#" class="nav-link active">Home</a></li>
+        <li><a href="registration.html" class="nav-link">Registration</a></li>
+        <li><a href="#featured" class="nav-link">Research</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#news-contact" class="nav-link">News & Contact</a></li>
+        <li><a href="login.html" class="nav-link">Login</a></li>
+      </ul>
+    </div>
+    <div class="Card">
+      <div class="CardInner">
+        <div class="Icon">🔎</div>
+        <div class="InputContainer">
+          <input placeholder="Find the research topic you love..." />
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section id="hero" class="hero">
+    <div class="container hero-content">
+      <h1>Connecting Brilliant Ideas with Visionary Investors</h1>
+      <p>Join a thriving community of researchers, professors, students, alumni, and investors building the future.</p>
+      <div class="hero-buttons">
+        <a href="#featured" class="btn btn-primary">Explore Research</a>
+        <a href="registration.html" class="btn btn-outline">Submit Proposal</a>
+        <a href="registration.html" class="btn btn-success">Find Investments</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="audience" class="section audience">
+    <h2 class="section-title">Who We Serve</h2>
+    <div class="audience-grid">
+      <div class="audience-card">
+        <h3>Researchers & Professors</h3>
+        <p>Post and showcase your latest proposals.</p>
+      </div>
+      <div class="audience-card">
+        <h3>Students</h3>
+        <p>Contribute ideas and join research teams.</p>
+      </div>
+      <div class="audience-card">
+        <h3>Alumni</h3>
+        <p>Share past projects and mentor new talent.</p>
+      </div>
+      <div class="audience-card">
+        <h3>Investors</h3>
+        <p>Find and fund the research that excites you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured" class="section featured-research">
+    <h2 class="section-title">Featured Research Proposals</h2>
+    <div class="research-cards">
+      <article class="research-card">
+        <img src="https://via.placeholder.com/350x170" alt="AI for Sustainable Agriculture" />
+        <span class="badge agriculture">Agriculture</span>
+        <h3>AI for Sustainable Agriculture</h3>
+        <p>Harnessing ML to boost crop yields and help small farmers in South Asia.</p>
+        <a href="registration.html" class="btn btn-primary small-btn">Learn More</a>
+      </article>
+      <article class="research-card">
+        <img src="https://via.placeholder.com/350x170" alt="Water Purification Nanotech" />
+        <span class="badge environment">Environment</span>
+        <h3>Water Purification Nanotech</h3>
+        <p>Revolutionary nanotech for affordable clean water solutions in Bangladesh.</p>
+        <a href="registration.html" class="btn btn-primary small-btn">Learn More</a>
+      </article>
+      <article class="research-card">
+        <img src="https://via.placeholder.com/350x170" alt="Ed-Tech for Remote Learning" />
+        <span class="badge education">Education</span>
+        <h3>Ed-Tech for Remote Learning</h3>
+        <p>Building resilient, inclusive platforms for rural and underprivileged students.</p>
+        <a href="registration.html" class="btn btn-primary small-btn">Learn More</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="testimonials" class="section testimonials">
+    <h2 class="section-title">What Our Community Says</h2>
+    <div class="testimonial-cards">
+      <div class="testimonial-card"><p>"ResearchConnect helped us find partners and funding for our climate study."</p><h4>Dr. Ayesha Khan</h4><small>Professor</small></div>
+      <div class="testimonial-card"><p>"As a student, I collaborated on exciting projects and grew my skills."</p><h4>Rahim Uddin</h4><small>Graduate Student</small></div>
+      <div class="testimonial-card"><p>"Finding impactful projects to invest in has never been easier."</p><h4>Farzana Malik</h4><small>Angel Investor</small></div>
+    </div>
+  </section>
+
+  <section id="news-contact" class="section news-contact">
+    <div class="container news-contact-grid">
+      <div class="latest-news">
+        <h3>Latest News</h3>
+        <ul>
+          <li>🌍 "Clean Water for All" receives national innovation award.</li>
+          <li>📢 New grant program announced for early-stage student research.</li>
+          <li>📈 ResearchConnect crosses 1,000 active projects!</li>
+        </ul>
+      </div>
+      <div class="contact-support">
+        <h3>Contact & Support</h3>
+        <form id="contact-form">
+          <label for="email" class="hidden-label">Email</label>
+          <input type="email" id="email" placeholder="Your Email" required />
+          <label for="message" class="hidden-label">Message</label>
+          <textarea id="message" placeholder="Your Message" rows="4" required></textarea>
+          <button type="submit" class="btn btn-primary full-width">Send</button>
+        </form>
+        <div class="support-links">
+          <a href="#">Help Center |</a>
+          <a href="#">FAQ |</a>
+          <a href="#">Join Community</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2025 ResearchConnect. All Rights Reserved.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login - ResearchConnect</title>
+  <link rel="stylesheet" href="registration.css" />
+  <script defer src="login.js"></script>
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="home.html">← Home</a>
+    <h2>Login</h2>
+    <form id="login-form">
+      <label for="identifier">Email or Username</label>
+      <input id="identifier" name="identifier" required placeholder="Email or Username" />
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" required placeholder="Password" />
+      <button type="submit">Login</button>
+      <p class="small">No account? <a href="registration.html">Register</a></p>
+      <div id="login-status" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</body>
+</html>
