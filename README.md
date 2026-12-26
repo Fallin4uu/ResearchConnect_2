@@ -1,12 +1,14 @@
-# ResearchConnect (Working Website)
+# ResearchConnect (second version)
 
-This is a complete, working website based on your files, with fixes and a Node.js backend.
+**The main, finished version is [Research-Connect](https://github.com/Fallin4uu/Research-Connect).** This one is kept for reference: it has the home page, a contact form, registration and login. It has no dashboards.
+
+A small website with a Node.js and MySQL backend.
 
 ## What's included
 - Express server with MySQL connection, security middleware, and session auth
 - Pages: Home (`/`), Registration (`/register`), Login (`/login`)
-- APIs: `POST /api/register`, `POST /api/login`, `GET /api/me`, `GET /logout`
-- Auto-creates a `users` table on first run
+- APIs: `POST /api/register`, `POST /api/login`, `POST /api/contact`, `GET /api/me`, `GET /logout`
+- Auto-creates the `users` and `contact_messages` tables on first run
 
 ## Setup
 1. Install Node.js LTS.
@@ -24,7 +26,7 @@ This is a complete, working website based on your files, with fixes and a Node.j
 CREATE DATABASE IF NOT EXISTS researchconnect CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 ```
 
-The app will create the `users` table automatically.
+The app will create its tables automatically.
 
 ## Project Structure
 ```
@@ -33,20 +35,12 @@ researchconnect-site/
 ├─ package.json
 ├─ .env.example
 └─ public/
-   ├─ home.html
-   ├─ registration.html
-   ├─ login.html
-   ├─ assets/
-   │  ├─ home.css
-   │  └─ registration.css
-   └─ js/
-      ├─ main.js
-      ├─ registration.js
-      └─ login.js
+   ├─ home.html, home.css, main.js
+   ├─ registration.html, registration.css, registration.js
+   ├─ login.html, login.js
+   └─ images/
 ```
 
 ## Notes
 - Passwords are hashed with bcrypt.
-- Registration HTML action was fixed to call `/api/register` via fetch.
-- Original routing bugs fixed (missing leading slashes, static serving, logout redirect).
 - If you deploy, set strong SESSION_SECRET and DB credentials.

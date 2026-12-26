@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
         statusEl.textContent = data.message || (data.errors && data.errors[0]?.msg) || 'Registration failed';
       } else {
         statusEl.textContent = 'Registration successful! Redirecting...';
-        setTimeout(() => location.href = 'dashboard', 800);
+        setTimeout(() => location.href = '/', 800);
       }
     } catch (err) {
       statusEl.textContent = 'Network error. Please try again.';

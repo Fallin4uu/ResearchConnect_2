@@ -219,4 +219,23 @@ input,textarea{
     .hero h1{
         font-size:30px
     }
+    .navbar-container,.nav-links,.audience-grid,.testimonials .testimonial-cards,.footer-container{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:12px
+    }
+    .nav-links{
+        padding:0;
+        margin:0
+    }
+    .audience-card,.testimonial-card{
+        width:100%
+    }
+    .section{
+        padding:36px 16px
+    }
+}
+
+.research-card[hidden] {
+  display: none;
 }

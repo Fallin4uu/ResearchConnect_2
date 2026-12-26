@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ResearchConnect</title>
   <link rel="stylesheet" href="home.css" />
-  <script defer src="/js/main.js"></script>
+  <script defer src="main.js"></script>
 </head>
 <body>
   <nav class="navbar">
@@ -17,14 +17,14 @@
         <li><a href="#featured" class="nav-link">Research</a></li>
         <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
         <li><a href="#news-contact" class="nav-link">News & Contact</a></li>
-        <li><a href="login.html" class="nav-link">Login</a></li>
+        <li><a href="login.html" class="nav-link" id="login-link">Login</a></li>
       </ul>
     </div>
     <div class="Card">
       <div class="CardInner">
         <div class="Icon">🔎</div>
         <div class="InputContainer">
-          <input placeholder="Find the research topic you love..." />
+          <input type="search" id="research-search" aria-label="Search research" placeholder="Find the research topic you love..." />
         </div>
       </div>
     </div>
@@ -68,21 +68,21 @@
     <h2 class="section-title">Featured Research Proposals</h2>
     <div class="research-cards">
       <article class="research-card">
-        <img src="https://via.placeholder.com/350x170" alt="AI for Sustainable Agriculture" />
+        <img src="images/agriculture.svg" alt="AI for Sustainable Agriculture" />
         <span class="badge agriculture">Agriculture</span>
         <h3>AI for Sustainable Agriculture</h3>
         <p>Harnessing ML to boost crop yields and help small farmers in South Asia.</p>
         <a href="registration.html" class="btn btn-primary small-btn">Learn More</a>
       </article>
       <article class="research-card">
-        <img src="https://via.placeholder.com/350x170" alt="Water Purification Nanotech" />
+        <img src="images/environment.svg" alt="Water Purification Nanotech" />
         <span class="badge environment">Environment</span>
         <h3>Water Purification Nanotech</h3>
         <p>Revolutionary nanotech for affordable clean water solutions in Bangladesh.</p>
         <a href="registration.html" class="btn btn-primary small-btn">Learn More</a>
       </article>
       <article class="research-card">
-        <img src="https://via.placeholder.com/350x170" alt="Ed-Tech for Remote Learning" />
+        <img src="images/education.svg" alt="Ed-Tech for Remote Learning" />
         <span class="badge education">Education</span>
         <h3>Ed-Tech for Remote Learning</h3>
         <p>Building resilient, inclusive platforms for rural and underprivileged students.</p>
@@ -114,9 +114,9 @@
         <h3>Contact & Support</h3>
         <form id="contact-form">
           <label for="email" class="hidden-label">Email</label>
-          <input type="email" id="email" placeholder="Your Email" required />
+          <input type="email" id="email" name="email" placeholder="Your Email" required />
           <label for="message" class="hidden-label">Message</label>
-          <textarea id="message" placeholder="Your Message" rows="4" required></textarea>
+          <textarea id="message" name="message" placeholder="Your Message" rows="4" required></textarea>
           <button type="submit" class="btn btn-primary full-width">Send</button>
         </form>
         <div class="support-links">
